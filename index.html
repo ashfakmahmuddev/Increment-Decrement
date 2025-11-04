@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Increment & Decrement</title>
+    <link rel="stylesheet" href="./src/output.css" />
+  </head>
+  <body class="bg-gray-700">
+    <!-- Increment Decrement Part Start -->
+    <section
+      id="partFive"
+      class="w-[1000px] m-auto mt-20 bg-gray-200 py-30 rounded-3xl"
+    >
+      <div class="flex justify-center items-center">
+        <button
+          id="minusBtn"
+          class="pt-3 pb-4 px-7 text-white text-4xl font-bold uppercase bg-red-800 rounded-2xl cursor-pointer"
+        >
+         decrement (-)
+        </button>
+        <span id="result" class="px-8 text-8xl font-black mb-[15px] text-teal-800">0</span>
+        <button
+          id="plusBtn"
+          class="pt-3 pb-4 px-6 text-white text-4xl font-bold uppercase bg-green-800 rounded-2xl cursor-pointer"
+        >
+         increment (+)
+        </button>
+      </div>
+      <div class="text-white text-center text-3xl capitalize font-semibold pt-10">
+        <h2 id="increment" class="bg-red-800 inline-block py-4 px-8 rounded-2xl" hidden>You can not increment above <span class="text-teal-500 font-bold text-4xl">10</span></h2>
+        <h2 id="decrement" class="bg-red-800 inline-block py-4 px-8 rounded-2xl" hidden>You can not decrement below <span class="text-teal-500 font-bold text-4xl">0</span></h2>
+      </div>
+    </section>
+    <!-- Increment Decrement Part End -->
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>
